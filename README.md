@@ -34,7 +34,7 @@ Prism 是一个 **Android 端、纯本地、液态玻璃风格** 的中文 AI �
    - 自适应降档改为**只降不升**（Premium → Standard → Minimal），避免运行中反复升降造成额外抖动；Minimal 依然是毛玻璃 + 悬浮层次，不会退化成平面 Material 卡片。
 4. **自动更新上线**
    - App 内置默认远端地址：`https://raw.githubusercontent.com/jackruin/prism-ai-news/main/assets/data/news.json`。
-   - 启动或下拉刷新时会拉取最新一期；拉取失败则继续使用本地缓存/内置快照，不会白屏。
+   - 启动后会在后台自动拉取最新一期，也支持在“今日”页下拉手动刷新；拉取失败则继续使用本地缓存/内置快照，不会白屏。
    - 仓库配置了 GitHub Actions，每天北京时间 07:15 自动抓取、翻译、校验并提交新一期 `news.json`。
 
 ## 当前版本快照
@@ -75,8 +75,8 @@ Prism 是一个 **Android 端、纯本地、液态玻璃风格** 的中文 AI �
 `lib/data/news_repository.dart`：
 
 1. `loadInitial()`：比较内置 JSON 与本地缓存的 `generated_at`，取较新的一份，保证离线可用。
-2. `refresh()`：向 `NEWS_URL` 发起 HTTPS GET（12 秒超时）；要求 `https`、返回条目 ≥ 5 条，成功才写入缓存并更新 UI，失败保留当前 edition 并弹出 toast 提示。
-3. 默认地址已指向本次 GitHub 仓库的 raw 文件；因此无需额外构建参数，安装后下拉刷新即可拿到每日新内容。若之后把仓库改名或迁移，重新构建时加 `--dart-define=NEWS_URL=https://.../news.json` 即可。
+2. `refresh()`：启动后由 `main.dart` 在后台自动调用一次（也可下拉手动触发），向 `NEWS_URL` 发起 HTTPS GET（12 秒超时）；要求 `https`、返回条目 ≥ 5 条，成功才写入缓存并更新 UI，失败保留当前 edition 并弹出 toast 提示。
+3. 默认地址已指向本次 GitHub 仓库的 raw 文件；因此无需额外构建参数，打开 App 会自动拿到每日新内容（也可下拉刷新）。若之后把仓库改名或迁移，重新构建时加 `--dart-define=NEWS_URL=https://.../news.json` 即可。
 
 ## 中文翻译管线
 
@@ -148,7 +148,7 @@ python3 pipeline/verify_edition.py assets/data/news.json
 - 触发：`cron: "15 23 * * *"`（UTC，即北京时间每天 07:15）+ 手动 `workflow_dispatch`
 - 步骤：跑管线单测（23 项）→ `aggregate.py` 更新 `assets/data/news.json` / `pipeline/state.json` / `pipeline/candidates.json` / `pipeline/translations_zh.json` → `verify_edition.py` 校验 → 有变化则自动 commit & push
 - 权限：`permissions: contents: write`；不需要任何 Secrets 或付费 API Key
-- App 侧：安装包默认指向该仓库的 raw `news.json`；每天打开 App 或下拉刷新即可看到新一期，无需重新安装 APK
+- App 侧：安装包默认指向该仓库的 raw `news.json`；每次打开 App 会自动拉取新一期（也可下拉刷新），无需重新安装 APK
 
 如某天管线产出不达标（信源不足、去重异常或中文覆盖不全），工作流会失败且**不会覆盖上一期内容**，App 继续展示上一期。可在 GitHub 仓库 Actions 页面点 “Run workflow” 手动触发。
 

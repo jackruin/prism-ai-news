@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 import 'package:material_ui/material_ui.dart';
@@ -27,4 +29,8 @@ Future<void> main() async {
   await state.bootstrap();
 
   runApp(PrismApp(state: state));
+
+  // Pull the latest daily edition in the background right after the first
+  // frame; offline launches keep showing the bundled/cached edition.
+  unawaited(state.refresh());
 }
