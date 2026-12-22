@@ -1,0 +1,12 @@
+name: Probe translation network
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe endpoints
+        run: |
+          echo "--- google"
+          curl -sS -m 10 -w '\nHTTP:%{http_code}\n' 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=Hello%20world' || true
+          echo "--- mymemory"
+          curl -sS -m 10 -w '\nHTTP:%{http_code}\n' 'https://api.mymemory.translated.net/get?q=Hello%20world&langpair=en%7Czh-CN' | head -c 500 || true
