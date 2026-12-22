@@ -1,0 +1,110 @@
+[
+  {
+    "id": "openai_blog",
+    "name": "OpenAI",
+    "site_url": "https://openai.com/news/",
+    "feed_url": "https://openai.com/news/rss.xml",
+    "language": "en",
+    "trust": 0.98,
+    "accent": "#10A37F"
+  },
+  {
+    "id": "google_deepmind",
+    "name": "Google DeepMind",
+    "site_url": "https://deepmind.google/discover/blog/",
+    "feed_url": "https://deepmind.google/blog/rss.xml",
+    "language": "en",
+    "trust": 0.97,
+    "accent": "#4C8DFF"
+  },
+  {
+    "id": "hugging_face",
+    "name": "Hugging Face",
+    "site_url": "https://huggingface.co/blog",
+    "feed_url": "https://huggingface.co/blog/feed.xml",
+    "language": "en",
+    "trust": 0.93,
+    "accent": "#FFC83D"
+  },
+  {
+    "id": "mit_tr_ai",
+    "name": "MIT Technology Review",
+    "site_url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+    "language": "en",
+    "trust": 0.94,
+    "accent": "#00B8A9"
+  },
+  {
+    "id": "the_verge_ai",
+    "name": "The Verge · AI",
+    "site_url": "https://www.theverge.com/ai-artificial-intelligence",
+    "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "language": "en",
+    "trust": 0.91,
+    "accent": "#FF4D6D"
+  },
+  {
+    "id": "ars_ai",
+    "name": "Ars Technica · AI",
+    "site_url": "https://arstechnica.com/ai/",
+    "feed_url": "https://arstechnica.com/ai/feed/",
+    "language": "en",
+    "trust": 0.91,
+    "accent": "#FF7A45"
+  },
+  {
+    "id": "nvidia_ai",
+    "name": "NVIDIA Deep Learning",
+    "site_url": "https://blogs.nvidia.com/blog/category/deep-learning/",
+    "feed_url": "https://blogs.nvidia.com/blog/category/deep-learning/feed/",
+    "language": "en",
+    "trust": 0.89,
+    "accent": "#76B900"
+  },
+  {
+    "id": "techcrunch_ai",
+    "name": "TechCrunch · AI",
+    "site_url": "https://techcrunch.com/category/artificial-intelligence/",
+    "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "language": "en",
+    "trust": 0.87,
+    "accent": "#00D09C"
+  },
+  {
+    "id": "the_decoder",
+    "name": "The Decoder",
+    "site_url": "https://the-decoder.com/",
+    "feed_url": "https://the-decoder.com/feed/",
+    "language": "en",
+    "trust": 0.86,
+    "accent": "#8577FF"
+  },
+  {
+    "id": "qbitai",
+    "name": "量子位",
+    "site_url": "https://www.qbitai.com/",
+    "feed_url": "https://www.qbitai.com/feed",
+    "language": "zh",
+    "trust": 0.88,
+    "accent": "#FF5C8A"
+  },
+  {
+    "id": "jiqizhixin",
+    "name": "机器之心",
+    "site_url": "https://www.jiqizhixin.com/",
+    "feed_url": "https://www.jiqizhixin.com/rss",
+    "language": "zh",
+    "trust": 0.92,
+    "accent": "#3D7BFF"
+  },
+  {
+    "id": "marktechpost",
+    "name": "MarkTechPost",
+    "site_url": "https://www.marktechpost.com/",
+    "feed_url": "https://www.marktechpost.com/feed/",
+    "language": "en",
+    "trust": 0.81,
+    "accent": "#9B7BFF"
+  }
+]

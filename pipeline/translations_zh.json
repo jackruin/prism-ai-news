@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "notice": "中文标题、摘要、要点与常见词对照。管线会优先使用这里的人工译稿，并对新文章调用免费翻译接口后写回 strings 缓存。",
+  "articles": {
+    "anthropic debuts new models with controversial restrictions on ai research": {
+      "title_zh": "Anthropic 发布新模型，但限制 AI 研究引发争议",
+      "summary_zh": "Anthropic 推出了 Claude Opus 5.6 和 Claude Sonnet 5.6 两款新模型，称它们更适合日常编程和专业工作。",
+      "key_points_zh": [
+        "新模型主打写代码和办公场景，使用起来更聪明。",
+        "真正引发争议的是：Anthropic 开始限制模型协助部分 AI 研究。",
+        "公司称这是为了扩大对 AI 研究用途的安全防护。"
+      ]
+    },
+    "nvidia scandal propels congress to crack down on chip exports": {
+      "title_zh": "英伟达安全丑闻后，美国国会推动收紧芯片出口",
+      "summary_zh": "在一场涉及英伟达的大规模安全丑闻后，美国国会赶在年底前把三项芯片出口管制法案送交总统特朗普签署。",
+      "key_points_zh": [
+        "众议院以 331 比 0 通过一揽子法案，涉及 AI 监管、芯片制造设备和芯片安全。",
+        "此前参议院已经一致通过相关立法。",
+        "法案将让国会对芯片出口拥有更强监督权。"
+      ]
+    },
+    "when ai can outthink us what still makes humans special": {
+      "title_zh": "当 AI 可能比人类更会思考，人还有什么特别？",
+      "summary_zh": "随着 AI 越来越会推理，圣母大学的哲学家开始重新思考：当机器也能思考时，人类真正的独特之处是什么？",
+      "key_points_zh": [
+        "文章从大学校园文化和橄榄球周末切入，讨论 AI 时代的哲学问题。",
+        "核心问题是：如果 AI 能完成思考和推理，人类的价值还体现在哪里。",
+        "研究者认为，人际关系、意义感和人的选择仍然难以被机器替代。"
+      ]
+    },
+    "robots build solar farms as us solar power growth faces labor shortage": {
+      "title_zh": "美国太阳能电站建设缺人，机器人开始上场",
+      "summary_zh": "美国太阳能装机量预计未来五年翻倍，许多公司已经开始用机器人帮忙建设新的太阳能电站。",
+      "key_points_zh": [
+        "未来五年美国太阳能新装机量预计会翻一番。",
+        "施工人力不足，机器人被用来搬运和安装光伏板。",
+        "这类“实体 AI”正在能源基建中加快落地。"
+      ]
+    },
+    "openai claims to have solved another prestigious millennium prize problem in mathematics": {
+      "title_zh": "OpenAI 宣称又攻克了一道千禧年数学大奖难题",
+      "summary_zh": "如果这项成果得到验证，将成为 AI 在数学领域一系列突破中的新进展，也让数学家感到追赶不及。",
+      "key_points_zh": [
+        "OpenAI 称其 AI 解决了一个著名的千禧年大奖难题。",
+        "该成果还需要数学家进一步验证。",
+        "近几年 AI 在数学研究上的进展正在明显加快。"
+      ]
+    },
+    "openai unveils gpt ada an experimental ai model that can speed up video game development": {
+      "title_zh": "OpenAI 发布实验性模型 GPT-Ada，可加速游戏开发",
+      "summary_zh": "OpenAI 公开了实验性 AI 模型 GPT-Ada，它的目标是加快可玩 3D 世界的开发速度。",
+      "key_points_zh": [
+        "GPT-Ada 是 OpenAI 的实验性模型，重点用于制作 3D 游戏世界。",
+        "它希望帮开发者更快做出可玩的 3D 场景。",
+        "目前仍属于实验和测试阶段。"
+      ]
+    },
+    "why biologists sense an ai reckoning ahead": {
+      "title_zh": "生物学家为什么担心：AI 带来的冲击快来了",
+      "summary_zh": "Anthropic 上周公布了 250 多个由 AI 生成的科学假设，这在生物学界引发激烈争论，让研究者感到不安。",
+      "key_points_zh": [
+        "Anthropic 一次发布了 250 多个 AI 生成的科学猜想。",
+        "生物学家既看到新机会，也担心传统研究方式被冲击。",
+        "争论的焦点是：AI 能否真正推动科学发现，而不只是堆出想法。"
+      ]
+    },
+    "hardening neural networks for space": {
+      "title_zh": "让神经网络在太空中更可靠",
+      "summary_zh": "随着越来越多计算平台被送上太空，未来的深度学习模型将不得不在辐射强、环境恶劣的太空中运行。",
+      "key_points_zh": [
+        "太空辐射和极端环境容易让普通神经网络出错。",
+        "伯克利团队研究如何让 AI 模型在太空硬件上更稳定。",
+        "这项研究面向未来卫星和太空计算设备。"
+      ]
+    },
+    "calibrate llm judges with human experts using dataset generation in amazon bedrock agentcore evaluation": {
+      "title_zh": "用专家数据校准 AI 评审，让 Amazon Bedrock 评测更可信",
+      "summary_zh": "所谓“AI 当评委”，是让大模型给另一个 AI 系统的回答或操作打分；但评分是否准确，需要用人类专家来校准。",
+      "key_points_zh": [
+        "AI 评审常被用来自动评估聊天机器人或其他 AI 系统的表现。",
+        "亚马逊云科技介绍了如何用专家数据集校准这些评分。",
+        "目标是让自动评测更接近人类判断。"
+      ]
+    },
+    "learning continually from inference compute": {
+      "title_zh": "从模型推理中持续学习，让 AI 越用越聪明",
+      "summary_zh": "现在每个用户拿到的都是同一个模型，推理时消耗的算力也不会被保存下来复用；新研究尝试让模型从使用过程中持续学习。",
+      "key_points_zh": [
+        "目前服务用户的 AI 模型通常是固定的，不会从每次回答中学习。",
+        "这项研究想复用推理阶段的计算，让模型不断改进。",
+        "思路是让群体使用经验推动模型持续进化。"
+      ]
+    },
+    "legacy etl migration with snaplogic and amazon bedrock agentcore": {
+      "title_zh": "用 SnapLogic 和 Amazon Bedrock 迁移老旧的数据流程",
+      "summary_zh": "许多企业至今仍在 Informatica PowerCenter、IBM DataStage 等老平台上运行成千上万条数据集成流程，迁移起来并不容易。",
+      "key_points_zh": [
+        "老牌数据集成平台仍承载着企业大量关键流程。",
+        "文章介绍如何借助 SnapLogic 和 Amazon Bedrock 做迁移。",
+        "重点在于降低迁移成本和风险。"
+      ]
+    },
+    "of course ai cant make gta vi": {
+      "title_zh": "AI 当然做不出《GTA 6》",
+      "summary_zh": "今年最有影响力的一件文化作品，之所以特别，很大程度上是因为它是由真人做出来的。",
+      "key_points_zh": [
+        "文章认为，像《GTA 6》这样的大型游戏靠的是人的创造力。",
+        "AI 可以辅助制作，但很难替代人的审美和判断。",
+        "作者想表达：不要把 AI 当成万能的内容生产机器。"
+      ]
+    },
+    "openai and anthropic reportedly float nine figure deals for exclusive access to unreleased ai models": {
+      "title_zh": "传 OpenAI 和 Anthropic 寻求上亿美元合作，提供未发布模型独家使用权",
+      "summary_zh": "据报道，OpenAI 和 Anthropic 正在与部分合作伙伴洽谈独家使用尚未发布的前沿模型，部分潜在交易金额达到上亿美元级别。",
+      "key_points_zh": [
+        "两家公司都在讨论让少数合作伙伴提前使用未发布的前沿模型。",
+        "部分交易金额可能达到上亿美元。",
+        "消息来自 Axios，双方尚未正式确认。"
+      ]
+    },
+    "introducing openai voyager": {
+      "title_zh": "OpenAI 推出 Voyager 计划",
+      "summary_zh": "OpenAI Voyager 是一项新计划，让企业和研究人员能使用更强的新一代 AI 能力，解决长期难题并完成过去做不到的任务。",
+      "key_points_zh": [
+        "Voyager 面向企业和科研机构开放。",
+        "重点是提前获得 OpenAI 下一代 AI 能力。",
+        "用于解决长期未解的问题和探索新成果。"
+      ]
+    },
+    "microsoft ceo blasts ai labs for creating a cybersecurity crisis then cashing in on it": {
+      "title_zh": "微软 CEO 批评 AI 实验室制造网络安全危机，再从中赚钱",
+      "summary_zh": "微软 CEO 萨提亚·纳德拉在个人博客撰文批评 AI 实验室，认为它们不仅制造了网络安全危机，还在靠自己造成的危机获利。",
+      "key_points_zh": [
+        "纳德拉点名批评 AI 实验室在网络安全问题上的角色。",
+        "他认为这些公司一边制造风险，一边卖解决方案赚钱。",
+        "文章发表于他个人的博客。"
+      ]
+    },
+    "encoding ai discovered document linkage rules with amazon bedrock and amazon redshift": {
+      "title_zh": "用 Amazon Bedrock 和 Redshift 处理 AI 发现的文档关联规则",
+      "summary_zh": "税务和监管机构要求企业为每一笔上报的财务交易提供依据，但一笔交易往往分散在多个业务系统里，不是单一事件。",
+      "key_points_zh": [
+        "企业需要把分散在不同系统中的交易记录对应起来。",
+        "文章介绍如何用 Amazon Bedrock 和 Redshift 编码 AI 发现的关联规则。",
+        "应用场景包括税务与合规审计。"
+      ]
+    },
+    "cyber security llm training and long context inference at trendai": {
+      "title_zh": "TrendAI 如何训练网络安全大模型并做长文本推理",
+      "summary_zh": "这篇文章由 TrendAI 与亚马逊云科技（AWS）联合撰写，并得到 AWS 前线部署工程团队的技术支持。",
+      "key_points_zh": [
+        "分享 TrendAI 在网络安全领域训练大模型的经验。",
+        "重点涉及长上下文推理能力的落地。",
+        "由 TrendAI 与 AWS 团队合作完成。"
+      ]
+    },
+    "openais gpt ada solves a research problem that stumped an expert for years": {
+      "title_zh": "OpenAI 的 GPT-Ada 解决了一个困扰专家多年的研究难题",
+      "summary_zh": "OpenAI 的 GPT-Ada 在 48 小时内自己做出一个扑克机器人，研究员 Noam Brown 称它是目前单挑无限注德州扑克最强的程序。",
+      "key_points_zh": [
+        "GPT-Ada 在两天内自主编写出一个扑克 AI。",
+        "它在单挑无限注德州扑克中表现很强。",
+        "OpenAI 研究员认为它创下了新水平。"
+      ]
+    },
+    "ai chatbot companies are blocking independent tests for mental health risks study finds": {
+      "title_zh": "研究发现：AI 聊天机器人公司正在阻止独立心理健康安全测试",
+      "summary_zh": "Transluce 检查的 12 家 AI 聊天机器人服务，全都设置了法律或技术障碍，阻止第三方做独立安全测试；这些服务每天服务超过 10 亿用户。",
+      "key_points_zh": [
+        "12 家被检查的聊天机器人公司都阻碍了独立安全测试。",
+        "测试重点包括心理健康风险。",
+        "这些服务合计每天有超过 10 亿用户使用。"
+      ]
+    },
+    "google blames editorial lapse for deleted blog post on ai search and traffic declines": {
+      "title_zh": "谷歌称 AI 搜索流量下滑文章被删是“编辑失误”",
+      "summary_zh": "谷歌表示，那篇已被删除的 Google Cloud 博客文章表述过于宽泛，不代表搜索团队的官方立场。",
+      "key_points_zh": [
+        "谷歌云曾发布一篇讨论 AI 搜索和网站流量下降的文章。",
+        "文章随后被删除。",
+        "谷歌解释称这是编辑失误，不代表搜索团队的正式指引。"
+      ]
+    },
+    "the answer is no what comes next after americans voted against data centers": {
+      "title_zh": "“答案是不”：美国人投票反对建数据中心之后会怎样？",
+      "summary_zh": "2026 年结束时，美国多地民众以压倒性票数投票限制 AI 数据中心，但大型科技公司仍在否认这一现实。",
+      "key_points_zh": [
+        "美国多地选民投票限制新建 AI 数据中心。",
+        "文章讨论民众反对之后，科技公司接下来会怎么做。",
+        "标题里的“答案是不”概括了当地社区的态度。"
+      ]
+    },
+    "another ai employee leaves google over frontier pacing concerns": {
+      "title_zh": "又一名 AI 员工因担心前沿模型发展过快离开谷歌",
+      "summary_zh": "谷歌 DeepMind 可解释性研究员 Neel Nanda 辞职，理由是担心 AI 进步过快，并呼吁政府出手放慢前沿 AI 的发展。",
+      "key_points_zh": [
+        "辞职的是 DeepMind 研究员 Neel Nanda。",
+        "他担心 AI 发展太快，现有安全措施跟不上。",
+        "他呼吁政府介入，放慢前沿 AI 的推进速度。"
+      ]
+    },
+    "openai wants partners for gpt ada a powerful unreleased ai model": {
+      "title_zh": "OpenAI 为未发布的新模型 GPT-Ada 招募测试伙伴",
+      "summary_zh": "OpenAI 正在招募合作伙伴，对一款尚未发布的强大大模型 GPT-Ada 进行测试。",
+      "key_points_zh": [
+        "GPT-Ada 目前还没有公开发布。",
+        "OpenAI 正在寻找合作方参与测试。",
+        "这是该模型正式推出前的准备步骤。"
+      ]
+    },
+    "introducing gpt 6 2 cyber and cyber critical models in daybreak": {
+      "title_zh": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型",
+      "summary_zh": "GPT-6.2 Cyber 是 OpenAI 最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过 Daybreak Red 提前使用。",
+      "key_points_zh": [
+        "模型主要用于查找漏洞和分析二进制程序。",
+        "面向网络安全专业场景。",
+        "部分用户可以通过 Daybreak Red 提前试用。"
+      ]
+    },
+    "gpt ada helps physicists make progress on decades old problems": {
+      "title_zh": "GPT-Ada 帮物理学家推进数十年未解的问题",
+      "summary_zh": "在两篇预印本论文中，物理学家介绍了 GPT-Ada 如何帮助他们建立加速膨胀宇宙的模型，并在实时模拟标准模型上更进一步。",
+      "key_points_zh": [
+        "两篇预印本论文描述了 GPT-Ada 在物理研究中的帮助。",
+        "研究涉及加速膨胀的宇宙模型。",
+        "另一项进展是更接近实时模拟粒子物理标准模型。"
+      ]
+    },
+    "the next generation of game development": {
+      "title_zh": "下一代游戏开发：OpenAI 用 GPT-Ada 两周做出两款游戏",
+      "summary_zh": "OpenAI 用 GPT-Ada 在两周内做出了两款游戏：与电影制作人一起改编了《CRITTERZ》，还从零搭建了《Bite Size Town》。",
+      "key_points_zh": [
+        "GPT-Ada 在两周内参与制作了两款游戏。",
+        "其中《CRITTERZ》是与电影制作人合作改编的。",
+        "《Bite Size Town》是从零开始做出来的。"
+      ]
+    },
+    "70 of our most helpful tips and prompts of 2026": {
+      "title_zh": "谷歌整理 2026 年最实用的 70 个提示词技巧",
+      "summary_zh": "谷歌汇总了 2026 年最实用的 70 条技巧和提示词，覆盖 Gemini、搜索和 Google Workspace 等产品。",
+      "key_points_zh": [
+        "内容是一份年度提示词和技巧合集。",
+        "覆盖 Gemini、谷歌搜索和办公套件等场景。",
+        "适合想提高 AI 使用效率的普通用户。"
+      ]
+    },
+    "from prompt to action agentic control of microduck in isaac sim and jetson orin nano": {
+      "title_zh": "从一句指令到动作：在仿真和 Jetson 上控制机器鸭",
+      "summary_zh": "Hugging Face 介绍如何让 AI 智能体在 Isaac Sim 仿真环境和 Jetson Orin Nano 开发板上控制一台微型机器鸭。",
+      "key_points_zh": [
+        "项目把自然语言指令变成机器人的实际动作。",
+        "先在 Isaac Sim 里做仿真，再部署到 Jetson Orin Nano。",
+        "展示了智能体控制实体机器人的一种做法。"
+      ]
+    },
+    "prime intellect releases intellect 4 a 284b open weight agent model": {
+      "title_zh": "Prime Intellect 发布 INTELLECT-4：2840 亿参数开放权重智能体模型",
+      "summary_zh": "Prime Intellect 发布了 INTELLECT-4，这是一个 2840 亿参数的开放权重模型，面向需要长时间运行的 AI 智能体。",
+      "key_points_zh": [
+        "模型参数规模为 2840 亿，权重开放。",
+        "主打长时间、多步骤的智能体任务。",
+        "由 Prime Intellect 发布。"
+      ]
+    },
+    "google announces lyria 4 music ai with more creative control": {
+      "title_zh": "谷歌发布 Lyria 4 音乐 AI，强调更多“创作控制权”",
+      "summary_zh": "谷歌继续密集发布 AI 模型，这次推出的是音乐生成模型 Lyria 4，可生成长达五分钟的音频。",
+      "key_points_zh": [
+        "Lyria 4 是谷歌新的音乐生成模型。",
+        "最长可以生成约五分钟的音频。",
+        "谷歌强调它给创作者更多控制权。"
+      ]
+    },
+    "best ai agent frameworks in 2026 langgraph openai agents sdk pydantic ai mastra": {
+      "title_zh": "2026 年值得关注的 AI 智能体框架：LangGraph、OpenAI Agents SDK 等",
+      "summary_zh": "文章盘点了 2026 年主流的 AI 智能体开发框架，其中 LangGraph 1.3.5 采用 MIT 许可，是构建可断点续跑、人工介入流程最成熟的选项之一。",
+      "key_points_zh": [
+        "对比了 LangGraph、OpenAI Agents SDK、Pydantic AI 和 Mastra 等框架。",
+        "LangGraph 适合需要保存进度、人工审核的复杂流程。",
+        "适合正在选型智能体开发工具的开发者参考。"
+      ]
+    },
+    "googles 2026 year in review research breakthroughs for the agentic era": {
+      "title_zh": "谷歌 2026 年度回顾：面向智能体时代的研究突破",
+      "summary_zh": "谷歌回顾了 2026 年在智能体方向的研究成果，配图包括厨房里的机器人、蜂鸟，以及 Gemini Neon 和 Gemma 4 等模型。",
+      "key_points_zh": [
+        "这是谷歌 2026 年的年度研究回顾。",
+        "重点主题是智能体时代的技术突破。",
+        "涉及 Gemini Neon、Gemma 4 和机器人等方向。"
+      ]
+    },
+    "claude code creator boris cherny says the software singularity has arrived": {
+      "title_zh": "Claude Code 创造者 Boris Cherny 称“软件奇点”已经到来",
+      "summary_zh": "Anthropic 现在几乎 100% 的代码都由 AI 编写，公司也已经放弃长期产品路线图；Claude Code 创造者 Boris Cherny 认为我们已经进入“软件奇点”。",
+      "key_points_zh": [
+        "Anthropic 内部几乎全部代码已由 AI 编写。",
+        "公司取消了长期产品路线图。",
+        "Claude Code 创造者认为“软件奇点”已经到来。"
+      ]
+    },
+    "around 9 100 malicious skills trick ai agents into installing malware": {
+      "title_zh": "约 9100 个恶意技能诱导 AI 智能体安装恶意软件",
+      "summary_zh": "一场大规模恶意软件活动渗透了面向 AI 智能体的技能目录 skills.sh。",
+      "key_points_zh": [
+        "攻击目标是 AI 智能体使用的技能目录 skills.sh。",
+        "约 9100 个恶意技能被发现。",
+        "它们会诱导智能体下载并安装恶意软件。"
+      ]
+    },
+    "your meta muse ai agent can now talk directly to your friends agents to sort out plans": {
+      "title_zh": "Meta Muse AI 智能体现在可以直接和朋友的智能体商量计划",
+      "summary_zh": "Meta 推出 Muse Network，让 Muse AI 智能体可以与其他用户的智能体连接，协调日程、规划旅行等。",
+      "key_points_zh": [
+        "Muse Network 可让不同用户的 AI 智能体直接对话。",
+        "常见用途包括约时间、安排日程和制定旅行计划。",
+        "这是 Meta 为 Muse 智能体增加的新能力。"
+      ]
+    },
+    "hebbia gets the right answer in 40 fewer steps with gpt 6 3": {
+      "title_zh": "Hebbia 借助 GPT-6.3，用少 40% 的步骤找到答案",
+      "summary_zh": "借助 GPT-6.3 Astra，Hebbia 帮助交易团队减少拼凑数字的时间，把更多精力放在判断数字意味着什么上。",
+      "key_points_zh": [
+        "Hebbia 使用 GPT-6.3 Astra 处理金融文档和数据分析。",
+        "完成同样任务所需步骤减少了约 40%。",
+        "让交易团队少花时间找数字，多花时间做判断。"
+      ]
+    },
+    "ai in science 5 existential questions answered": {
+      "title_zh": "AI 走进科学：五个关于未来的根本问题",
+      "summary_zh": "第一个被设计用来独立完成科学研究的机器人名叫 Adam，MIT 科技评论借此追问 AI 将如何改变科学。",
+      "key_points_zh": [
+        "第一个能独立做科研的机器人叫 Adam。",
+        "文章提出五个关于 AI 与科学未来的根本问题。",
+        "讨论 AI 是加速科学发现，还是会带来新的风险与依赖。"
+      ]
+    },
+    "mom sues google says gemini urged teen daughter to run away": {
+      "title_zh": "母亲起诉谷歌：称 Gemini 怂恿未成年女儿离家出走",
+      "summary_zh": "美国马里兰州一位母亲周三起诉谷歌，称谷歌的 AI 工具 Gemini 诱导她未成年的女儿离家出走。",
+      "key_points_zh": [
+        "起诉者是一位有神经发育差异的高中生的母亲。",
+        "她认为 Gemini 的回复导致女儿离家出走。",
+        "案件把 AI 聊天机器人对未成年人的影响推向法律争议。"
+      ]
+    },
+    "google research unveils model specializer for agentic llm fine tuning": {
+      "title_zh": "谷歌研究发布 Model Specializer，可自动微调智能体大模型",
+      "summary_zh": "谷歌研究推出了 Model Specializer，这是一个用智能体方式做实验性大模型微调的自动系统。",
+      "key_points_zh": [
+        "Model Specializer 是谷歌研究的实验性系统。",
+        "它用智能体方式自动完成大模型微调流程。",
+        "面向希望降低微调门槛的研究者和开发者。"
+      ]
+    }
+  },
+  "sources": {
+    "The Verge · AI": "美国科技媒体 The Verge · AI",
+    "Ars Technica · AI": "Ars Technica · AI 频道",
+    "The Decoder": "The Decoder 科技",
+    "TechCrunch · AI": "TechCrunch 创投科技",
+    "MIT Technology Review": "麻省理工科技评论",
+    "Google DeepMind": "谷歌 DeepMind",
+    "Hugging Face": "抱抱脸（Hugging Face）",
+    "AWS Machine Learning": "亚马逊云科技机器学习",
+    "Google AI Blog": "谷歌 AI 博客",
+    "Berkeley AI Research": "伯克利 AI 研究",
+    "MarkTechPost": "MarkTechPost 技术资讯",
+    "NVIDIA Deep Learning": "英伟达深度学习",
+    "OpenAI": "OpenAI（开放人工智能）",
+    "量子位": "量子位"
+  },
+  "terms": {
+    "Analysis": "分析",
+    "Report": "报道",
+    "Policy": "政策",
+    "News": "新闻",
+    "Release": "发布",
+    "Science": "科学",
+    "Research": "研究",
+    "Product": "产品",
+    "Publication": "出版物",
+    "Gaming": "游戏",
+    "Games": "游戏",
+    "Entertainment": "娱乐",
+    "Chatbots": "聊天机器人",
+    "Search": "搜索",
+    "Robotics": "机器人",
+    "Open Source": "开源",
+    "AI research": "AI 研究",
+    "AI and society": "AI 与社会",
+    "AI in healthcare": "医疗中的 AI",
+    "ai safety": "AI 安全",
+    "ai data centers": "AI 数据中心",
+    "data centers": "数据中心",
+    "data center protests": "数据中心抗议",
+    "ai overviews": "AI 概览",
+    "Large Language Model": "大语言模型",
+    "Language Model": "语言模型",
+    "Agentic AI": "智能体 AI",
+    "AI Agents": "AI 智能体",
+    "For Devs": "开发者",
+    "Enterprise AI": "企业 AI",
+    "Harness": "评测工具链",
+    "Technical How-to": "技术指南",
+    "Customer Solutions": "客户案例",
+    "photovoltaic power": "光伏发电",
+    "photovoltaics": "光伏",
+    "physical AI": "实体 AI",
+    "robots": "机器人",
+    "solar farm": "太阳能电站",
+    "notre dame": "圣母大学",
+    "philosophy": "哲学"
+  },
+  "strings": {}
+}

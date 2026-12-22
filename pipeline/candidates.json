@@ -1,0 +1,92 @@
+[
+  {
+    "id": "apple_ml",
+    "name": "Apple Machine Learning",
+    "site_url": "https://machinelearning.apple.com/",
+    "feed_url": "https://machinelearning.apple.com/rss.xml",
+    "language": "en",
+    "trust": 0.92,
+    "accent": "#C9CED8"
+  },
+  {
+    "id": "google_ai_blog",
+    "name": "Google AI Blog",
+    "site_url": "https://blog.google/technology/ai/",
+    "feed_url": "https://blog.google/technology/ai/rss/",
+    "language": "en",
+    "trust": 0.92,
+    "accent": "#4285F4"
+  },
+  {
+    "id": "microsoft_research",
+    "name": "Microsoft Research",
+    "site_url": "https://www.microsoft.com/en-us/research/blog/",
+    "feed_url": "https://www.microsoft.com/en-us/research/feed/",
+    "language": "en",
+    "trust": 0.9,
+    "accent": "#5B8DEF"
+  },
+  {
+    "id": "meta_ai",
+    "name": "Meta AI",
+    "site_url": "https://ai.meta.com/blog/",
+    "feed_url": "https://ai.meta.com/blog/rss/",
+    "language": "en",
+    "trust": 0.9,
+    "accent": "#0866FF"
+  },
+  {
+    "id": "aws_ml",
+    "name": "AWS Machine Learning",
+    "site_url": "https://aws.amazon.com/blogs/machine-learning/",
+    "feed_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "language": "en",
+    "trust": 0.86,
+    "accent": "#FF9900"
+  },
+  {
+    "id": "bair_blog",
+    "name": "Berkeley AI Research",
+    "site_url": "https://bair.berkeley.edu/blog/",
+    "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+    "language": "en",
+    "trust": 0.86,
+    "accent": "#F2C94C"
+  },
+  {
+    "id": "simon_willison",
+    "name": "Simon Willison",
+    "site_url": "https://simonwillison.net/",
+    "feed_url": "https://simonwillison.net/atom/everything/",
+    "language": "en",
+    "trust": 0.84,
+    "accent": "#58C4DD"
+  },
+  {
+    "id": "venturebeat_ai",
+    "name": "VentureBeat · AI",
+    "site_url": "https://venturebeat.com/category/ai/",
+    "feed_url": "https://venturebeat.com/category/ai/feed/",
+    "language": "en",
+    "trust": 0.82,
+    "accent": "#FF5F57"
+  },
+  {
+    "id": "ai_news",
+    "name": "AI News",
+    "site_url": "https://www.artificialintelligence-news.com/",
+    "feed_url": "https://www.artificialintelligence-news.com/feed/",
+    "language": "en",
+    "trust": 0.76,
+    "accent": "#3ED6B5"
+  },
+  {
+    "id": "stability_rss_feed",
+    "name": "RSS Feed",
+    "feed_url": "https://stability.ai/news-updates?format=rss",
+    "site_url": "https://stability.ai",
+    "language": "en",
+    "trust": 0.72,
+    "accent": "#B58CFF"
+  }
+]

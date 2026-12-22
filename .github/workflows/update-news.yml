@@ -1,0 +1,49 @@
+name: Update Prism news edition
+
+on:
+  schedule:
+    # 07:15 Asia/Shanghai (GitHub cron runs in UTC)
+    - cron: "15 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prism-news-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pipeline unit tests
+        run: python3 -m unittest discover -s pipeline/tests -v
+
+      - name: Aggregate RSS feeds into assets/data/news.json
+        # Pure standard library: no pip install, no paid AI API.
+        run: python3 pipeline/aggregate.py --output assets/data/news.json --state pipeline/state.json
+
+      - name: Verify edition contract
+        run: python3 pipeline/verify_edition.py assets/data/news.json
+
+      - name: Commit refreshed edition and source health
+        run: |
+          git config user.name "prism-bot"
+          git config user.email "prism-bot@users.noreply.github.com"
+          git add assets/data/news.json pipeline/state.json pipeline/candidates.json pipeline/translations_zh.json
+          if git diff --cached --quiet; then
+            echo "No edition changes today."
+          else
+            git commit -m "chore(news): refresh edition $(date -u +%Y-%m-%d)"
+            git push
+          fi

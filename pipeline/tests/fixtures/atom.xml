@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fixture AI Atom</title>
+  <id>https://example.org/</id>
+  <entry>
+    <title type="html"><![CDATA[Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS]]></title>
+    <link rel="alternate" type="text/html" href="https://example.org/aws/claude-5-6" />
+    <id>tag:example.org,2026:claude</id>
+    <published>2026-12-21T19:58:00Z</published>
+    <updated>2026-12-21T20:10:00Z</updated>
+    <author><name>AWS News</name></author>
+    <summary>Today we are announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock. Customers can use the new models immediately.</summary>
+    <link rel="enclosure" type="image/png" href="https://example.org/images/aws-claude.png" />
+  </entry>
+  <entry>
+    <title>Robots learn to fold laundry at home</title>
+    <link rel="alternate" type="text/html" href="https://example.org/robots" />
+    <id>tag:example.org,2026:robots</id>
+    <published>2026-12-19T10:00:00Z</published>
+    <summary>A new visual-language policy lets a humanoid robot fold unfamiliar clothes. The robot adapts without task-specific training.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Fixture AI Blog</title>
+    <link>https://example.com/</link>
+    <item>
+      <title><![CDATA[Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with better computer use]]></title>
+      <link>https://example.com/news/claude-5-6?utm_source=rss</link>
+      <guid>claude-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 21:06:47 GMT</pubDate>
+      <dc:creator>Fixture Author</dc:creator>
+      <category>Models</category>
+      <description><![CDATA[<p><img src="https://example.com/images/claude.png" /></p><p>Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same prices as before. The models improve agentic coding and spatial reasoning.</p>]]></description>
+    </item>
+    <item>
+      <title>OpenAI opens a new safety research lab</title>
+      <link>https://example.com/news/openai-safety-lab</link>
+      <guid>openai-safety-lab</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 GMT</pubDate>
+      <description>The lab will study reliability and evaluation for frontier AI models. It will publish its first benchmark next year.</description>
+      <media:content url="https://example.com/images/lab.jpg" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>
