@@ -90,6 +90,7 @@ class Translator:
         self._dirty = False
         self._failures = 0
         self._disabled = not allow_network
+        self._google_disabled = False
 
     # -- lookups ---------------------------------------------------------
     def article_seed(self, title: str) -> dict[str, Any] | None:
@@ -145,13 +146,21 @@ class Translator:
             return original
 
         translated = ""
-        for provider in (self._google, self._mymemory):
+        providers = []
+        if not self._google_disabled:
+            providers.append(("google", self._google))
+        providers.append(("mymemory", self._mymemory))
+        for name, provider in providers:
             try:
                 translated = provider(original)
                 if translated and has_cjk(translated):
                     break
                 translated = ""
             except Exception:  # noqa: BLE001 - best effort only
+                # Google's free gtx endpoint answers 429 to GitHub-hosted
+                # runners; remember that and go straight to MyMemory.
+                if name == "google":
+                    self._google_disabled = True
                 translated = ""
         if translated:
             self.strings[original] = translated
@@ -188,16 +197,13 @@ class Translator:
                 summary_zh = str(seed.get("summary_zh") or (self.translate(summary) if summary else ""))
                 points = [str(p) for p in (seed.get("key_points_zh") or []) if str(p).strip()]
             else:
+                # Keep the free-translation budget to two short requests per
+                # story (title + summary). Bullets are split from the Chinese
+                # summary locally, so a busy news day cannot exhaust the
+                # public translation quota and stall the edition.
                 title_zh = self.translate(title)
                 summary_zh = self.translate(summary) if summary else ""
-                raw_points = _sentences_for_points(content, summary)
-                points = []
-                for point in raw_points:
-                    zh = self.translate(point)
-                    if zh and zh not in points:
-                        points.append(zh)
-                if not points and summary_zh:
-                    points = _split_translated(summary_zh)
+                points = _split_translated(summary_zh) if has_cjk(summary_zh) else []
 
         if not title_zh:
             title_zh = title

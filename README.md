@@ -83,7 +83,7 @@ Prism 是一个 **Android 端、纯本地、液态玻璃风格** 的中文 AI �
 `pipeline/prism_news/translate.py` + `pipeline/translations_zh.json`：
 
 - `translations_zh.json` 包含 `articles`（按归一化英文标题索引的人工种子/缓存：中文标题、中文摘要、最多 3 条通俗要点）、`sources`（来源中文名）、`terms`（标签中文名）、`strings`（界面/短文本缓存）。
-- 本地化时优先命中种子；新文章默认尝试免费 Google gtx → MyMemory 接口（6 秒超时，连续失败 2 次即熔断），成功结果写回缓存。
+- 本地化时优先命中种子；新文章默认尝试免费翻译接口（Google gtx → MyMemory，6 秒超时；实测 GitHub Actions 上 Google 返回 429，会自动跳过并直接用可用的 MyMemory）。为节省免费额度，新文章只联网翻译标题和摘要（两次请求），要点由中文摘要本地拆分；成功结果写回 `strings` 缓存，下次不重复请求。
 - `--no-translate-network` 或单元测试中不联网，只查种子/缓存，避免测试不稳定。
 - `verify_edition.py` 设有中文质量门：所有文章必须有中文标题 + 摘要；若覆盖率不达标会阻止覆盖上一期 `news.json`，宁可当天不更新也不发布看不懂的英文内容。
 - 若当天新增文章翻译失败，可把标题加入 `pipeline/translations_zh.json` 的 `articles` 后重新运行（或手动在 GitHub Actions 重新触发）。
@@ -230,6 +230,6 @@ flutter test tool/golden_capture_test.dart --update-goldens
 ## 已知限制 / 第一版不做的事
 
 - 不做用户系统、后端、付费 AI 摘要 API、管理后台、Google Play 上架。
-- 新文章的免费翻译接口在 GitHub Actions 上的可用性取决于运行环境网络；种子文章完全离线可译。若某天接口不可用且新文章无种子，质量门会阻止当天更新（不会发布英文标题）。
+- 新文章的免费翻译接口在 GitHub Actions 上的可用性取决于运行环境网络（已实测 MyMemory 可用，Google gtx 返回 429 会被跳过）；种子文章完全离线可译。若某天接口不可用且新文章无种子，质量门会阻止当天更新（不会发布英文标题），保留上一期。
 - 规则摘要是抽取式而非生成式；要点由种子人工撰写或从原文句子中提取，不一定每篇都有 3 条。
 - 玻璃效果的真实 GPU 表现（premium 折射、帧率与自动降档）需在 Android 真机/模拟器上确认；当前自动化测试环境是 `flutter_tester`，会用 Minimal 毛玻璃回退渲染。如果首帧偏重，App 会自动降档，信源雷达页可看到当前档位与阶段。
